@@ -261,3 +261,24 @@ function wpb_wiz_after_theme_setup(){
 	remove_theme_support( 'wc-product-gallery-slider' );
 }
 add_action( 'after_setup_theme', 'wpb_wiz_after_theme_setup', 99 );
+
+
+// Add shortcode for layout builder
+
+add_shortcode( 'wpb_wiz_product_image', 'wpb_wiz_product_image_shortcode' );
+function wpb_wiz_product_image_shortcode( $atts ){
+
+	extract(shortcode_atts(array(
+		'x_class'		=> '',
+    ), $atts));
+
+    ob_start();
+
+    if( is_product() ){
+    	echo '<div class="wpb-wz-images-shortcode'. esc_attr( $x_class ? ' ' . $x_class : '' ) .'">';
+	   		wpb_wiz_modified_single_images();
+	    echo '</div>';
+    }
+
+	return ob_get_clean();
+}

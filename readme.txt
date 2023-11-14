@@ -1,9 +1,9 @@
 === Product Image Zoom for WooCommerce - Zoom Product Image on Hover - Product Gallery & Image Zoom ===
-Contributors: wpbean
-Tags: product image zoom for woocommerce plugin, woocommerce zoom, woocommerce zoom magnifier, woocommerce zoom plugin, zoom product image on hover, product image zoom for woocommerce, woocommerce product image zoom plugin, zoom product image on hover
+Contributors: wpbean, imranwpb
+Tags: woocommerce zoom, woocommerce, magnifier, zoom, Product Gallery, slider, product gallery slider
 Requires at least: 5.0
-Tested up to: 6.1.1
-Stable tag: 1.05.2
+Tested up to: 6.4.1
+Stable tag: 1.05.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -193,5 +193,9 @@ This plugin requires WooCommerce hooks to function. If your theme overrides the 
 
 = version 1.05.2 =
 * Tested with WooCommerce 7.3.0 and WordPress 6.1.1
+
+= version 1.05.3 =
+* Tested with WooCommerce 7.5.0 and WordPress 6.1.1
+* ShortCode added for using the zoom with page builders.
 
 == Upgrade notice ==
