@@ -1,11 +1,14 @@
-=== Product Image Zoom for WooCommerce - Zoom Product Image on Hover - Product Gallery & Image Zoom ===
+=== Product Image Zoom for WooCommerce - Product Gallery Thumbnail Slider ===
 Contributors: wpbean, imranwpb
-Tags: woocommerce zoom, woocommerce, magnifier, zoom, Product Gallery, slider, product gallery slider
+Tags: woocommerce zoom, woocommerce, magnifier, zoom, Product Gallery
 Requires at least: 5.0
-Tested up to: 6.4.1
-Stable tag: 1.05.3
-License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tested up to: 6.6.2
+Requires PHP: 7.4
+Stable tag: 1.05.4
+License: GPLv3
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+
+Enhance your WooCommerce store with product image zoom feature with gallery, slider & popup. Offering a interactive shopping experience to customers.
 
 == Description ==
 
@@ -31,6 +34,7 @@ Product Image Zoom for Woocommerce PRO's premium edition has an advanced setting
 * Work with all themes for WordPress.
 * Simple to use.
 * Developer-friendly and flexible.
+* WPML, Polylang, GTranslate and all others multi-language plugin support.
 
 
 ### PRO Version Features
@@ -58,6 +62,7 @@ https://www.youtube.com/watch?v=RazygtLHNPs
 
 >[WPB Woocommerce Product slider](https://wordpress.org/plugins/wpb-woocommerce-product-slider/)  |  [WPB WooCommerce Related Products Slider](https://wordpress.org/plugins/wpb-woocommerce-related-products-slider/)  |  [WooCommerce LightBox](https://wordpress.org/plugins/woocommerce-lightbox/)   |  [WooCommerce Custom Tab Manager](https://wordpress.org/plugins/wpb-woocommerce-custom-tab-manager/)
 
+
 == Installation ==
 
 * Install it as a regular WordPress plugin
@@ -67,7 +72,6 @@ https://www.youtube.com/watch?v=RazygtLHNPs
 * Go to any single product page of Woocommerce product.
 
 * Hover product image.
-
 
 
 == Frequently asked questions ==
@@ -197,5 +201,8 @@ This plugin requires WooCommerce hooks to function. If your theme overrides the 
 = version 1.05.3 =
 * Tested with WooCommerce 7.5.0 and WordPress 6.1.1
 * ShortCode added for using the zoom with page builders.
+
+= version 1.05.4 =
+* Tested with WooCommerce 8.3.1 and WordPress 6.4.1
 
 == Upgrade notice ==
