@@ -4,7 +4,7 @@ Tags: woocommerce zoom, woocommerce, magnifier, zoom, Product Gallery
 Requires at least: 5.0
 Tested up to: 6.8.1
 Requires PHP: 7.4
-Stable tag: 1.05.8
+Stable tag: 1.05.9
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -214,5 +214,8 @@ This plugin requires WooCommerce hooks to function. If your theme overrides the 
 
 = version 1.05.8 =
 * Removed discount page.
+
+= version 1.05.9 =
+* Code improvement.
 
 == Upgrade notice ==
