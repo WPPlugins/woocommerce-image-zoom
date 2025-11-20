@@ -2,11 +2,11 @@
 Contributors: wpbean, imranwpb
 Tags: woocommerce zoom, woocommerce, magnifier, zoom, Product Gallery
 Requires at least: 5.0
-Tested up to: 6.8.3
+Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.08
-License: GPLv3
-License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Stable tag: 1.09
+License: GPL-2.0+
+License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
 WPB Product Image Zoom for WooCommerce can provide an interactive shopping experience to customers by adding a zoom feature and gallery images slider.
 
@@ -221,5 +221,9 @@ This plugin requires WooCommerce hooks to function. If your theme overrides the 
 
 = version 1.08 =
 * Available hire class prefixed.
+
+= version 1.09 =
+* Code quality improved.
+* Checked with the Plugin Check (PCP).
 
 == Upgrade notice ==
