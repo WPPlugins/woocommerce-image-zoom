@@ -4,7 +4,7 @@
  * Plugin Name:       Product Image Zoom & Gallery for WooCommerce by WPBean
  * Plugin URI:        https://wpbean.com/downloads/woocommerce-image-zoom-pro/
  * Description:       Highly customizable product image zoom plugin for Woocommerce Store. 
- * Version:           1.09
+ * Version:           2.0
  * Author:            wpbean
  * Author URI:        https://wpbean.com/
  * License:           GPL-2.0+
@@ -114,7 +114,7 @@ function wpb_wiz_pro_discount_admin_notice()
 {
 	$user_id = get_current_user_id();
 	if (!get_user_meta($user_id, 'wpb_wiz_pro_discount_dismissed')) {
-		printf('<div class="wpb-wiz-discount-notice updated" style="padding: 30px 20px;border-left-color: #27ae60;border-left-width: 5px;margin-top: 20px;"><p style="font-size: 18px;line-height: 32px">%s <a target="_blank" href="%s">%s</a>! %s <b>%s</b></p><a href="%s">%s</a></div>', esc_html__('Get a 10% exclusive discount on the premium version of the', 'woocommerce-image-zoom'), 'https://wpbean.com/downloads/woocommerce-image-zoom-pro/', esc_html__('Product Image Zoom for WooCommerce', 'woocommerce-image-zoom'), esc_html__('Use discount code - ', 'woocommerce-image-zoom'), '10PERCENTOFF', esc_url(add_query_arg('wpb-wiz-pro-discount-admin-notice-dismissed', 'true')), esc_html__('Dismiss', 'woocommerce-image-zoom'));
+		printf('<div class="wpb-wiz-discount-notice updated" style="padding: 30px 20px;border-left-color: #27ae60;border-left-width: 5px;margin-top: 20px;"><p style="font-size: 18px;line-height: 32px">%s <a target="_blank" href="%s">%s</a>! %s <b>%s</b></p><a href="%s">%s</a></div>', esc_html__('Get a 10% exclusive discount on the premium version of the', 'woocommerce-image-zoom'), 'https://wpbean.com/downloads/woocommerce-image-zoom-pro/', esc_html__('Product Image Zoom for WooCommerce', 'woocommerce-image-zoom'), esc_html__('Use discount code - ', 'woocommerce-image-zoom'), 'NewCustomer', esc_url(add_query_arg('wpb-wiz-pro-discount-admin-notice-dismissed', 'true')), esc_html__('Dismiss', 'woocommerce-image-zoom'));
 	}
 }
 
