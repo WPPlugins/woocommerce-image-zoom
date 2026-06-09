@@ -4,7 +4,7 @@
  * Plugin Name:       Product Image Zoom & Gallery for WooCommerce by WPBean
  * Plugin URI:        https://wpbean.com/downloads/woocommerce-image-zoom-pro/
  * Description:       Highly customizable product image zoom plugin for Woocommerce Store. 
- * Version:           2.0
+ * Version:           2.1
  * Author:            wpbean
  * Author URI:        https://wpbean.com/
  * License:           GPL-2.0+
@@ -55,7 +55,7 @@ if (defined('WPB_WIZ_PLUGIN_DIR')) {
 function wpb_wiz_free_plugin_actions_links($links)
 {
 	$links[] = '<a href="https://wpbean.com/support/" target="_blank">' . esc_html__('Support', 'woocommerce-image-zoom') . '</a>';
-	$links[] = '<a href="options-general.php?page=wpb_woocommerce_image_zoom_settings">' . esc_html__('Settings', 'woocommerce-image-zoom') . '</a>';
+	$links[] = '<a href="admin.php?page=wpb_woocommerce_image_zoom_settings">' . esc_html__('Settings', 'woocommerce-image-zoom') . '</a>';
 	return $links;
 }
 
