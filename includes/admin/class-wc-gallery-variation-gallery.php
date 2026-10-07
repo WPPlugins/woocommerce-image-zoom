@@ -425,6 +425,16 @@ class WPBean_PGS_Variation_Gallery
         // falls back to the parent product image for variations with no image.
         $variation_data['image']['wcpg_has_image'] = ! empty($variation->get_image_id());
 
+        // WC 11.1+ ships pre-rendered core gallery markup with each variation.
+        // add-to-cart-variation.js replaces the first `.woocommerce-product-gallery`
+        // in the product with it — which is our wrapper — swapping our gallery for
+        // the default flexslider one (and restoring the default one on reset).
+        // Our gallery handles variation swaps itself via wcpg_variation_gallery,
+        // so blank the markup to keep core's JS on its no-op path.
+        if (isset($variation_data['gallery_images_html'])) {
+            $variation_data['gallery_images_html'] = '';
+        }
+
         $config = $result['config'];
 
         // Feature must not be disabled in the settings. A missing key (presets
