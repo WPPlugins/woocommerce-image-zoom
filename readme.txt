@@ -1,18 +1,18 @@
-=== AI Product Gallery Slider for WooCommerce, Slider, Zoom, Video & Variation Images - WPBean ===
+=== AI Product Gallery Slider, Additional Variation Images, Product Video, Product Image Zoom and Lightbox for WooCommerce - WPBean ===
 Contributors: wpbean, imranwpb
 Tags: woocommerce product gallery slider, product video, additional variation image gallery, woocommerce zoom, product image zoom
 Requires at least: 6.0
-Tested up to: 7.1.3
+Tested up to: 7.1.4
 Requires PHP: 8.3
-Stable tag: 3.0.5
+Stable tag: 3.0.6
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
-WooCommerce product gallery plugin with slider, zoom, video, variation images, lightbox & AI-powered setup.
+WooCommerce product gallery slider plugin with zoom, product video, additional variation images, lightbox.
 
 == Description ==
 
-Transform your WooCommerce store with a modern product gallery experience featuring slider, zoom, video, lightbox, and variation image support — all in one powerful plugin.
+Upgrade your WooCommerce store with a feature-rich product gallery that combines image sliders, image zoom, product videos, lightbox viewing, and additional variation images in one easy-to-use plugin.
 
 [__Live Demo__](https://product-gallery.wpbean.com/product/stow-organizer/) | [__Full Features List__](https://wpbean.com/woocommerce-product-gallery/) | [__Documentation__](https://docs.wpbean.com/docs/ai-product-gallery-slider-for-woocommerce/) | [__Upgrade to Pro!__](https://wpbean.com/woocommerce-product-gallery/pricing/)
 
@@ -27,6 +27,8 @@ https://www.youtube.com/watch?v=dlc2Mn_MRRs
 * WooCommerce lightbox gallery
 * Mobile-optimized product gallery layouts
 * AI-powered gallery assistant
+
+**Compatible with WooCommerce’s new Additional Variation Images Gallery feature.**
 
 = 👉 Ideal for anyone searching for: =
 
@@ -751,6 +753,9 @@ Yes. You can start with a ready-made preset and use AI suggestions to customize 
 = version 3.0.5 =
 * Fixed the gallery being replaced by the default WooCommerce gallery when a variation was selected on WooCommerce 11.1 and later (seen with themes like Twenty Twelve).
 * Fixed the default WooCommerce gallery staying on the page after clearing the selected variation.
+
+= version 3.0.6 =
+* Freemius SDK updated.
 
 == Upgrade Notice ==
 
