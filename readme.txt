@@ -1,18 +1,18 @@
-=== AI Product Gallery Slider, Additional Variation Images, Product Video, Product Image Zoom and Lightbox for WooCommerce - WPBean ===
+=== AI Product Gallery Slider for WooCommerce, Slider, Zoom, Video & Variation Images - WPBean ===
 Contributors: wpbean, imranwpb
 Tags: woocommerce product gallery slider, product video, additional variation image gallery, woocommerce zoom, product image zoom
 Requires at least: 6.0
-Tested up to: 7.1.4
+Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 3.0.6
+Stable tag: 3.0.7
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
-WooCommerce product gallery slider plugin with zoom, product video, additional variation images, lightbox.
+WooCommerce product gallery plugin with slider, zoom, video, variation images, lightbox & AI-powered setup.
 
 == Description ==
 
-Upgrade your WooCommerce store with a feature-rich product gallery that combines image sliders, image zoom, product videos, lightbox viewing, and additional variation images in one easy-to-use plugin.
+Transform your WooCommerce store with a modern product gallery experience featuring slider, zoom, video, lightbox, and variation image support — all in one powerful plugin.
 
 [__Live Demo__](https://product-gallery.wpbean.com/product/stow-organizer/) | [__Full Features List__](https://wpbean.com/woocommerce-product-gallery/) | [__Documentation__](https://docs.wpbean.com/docs/ai-product-gallery-slider-for-woocommerce/) | [__Upgrade to Pro!__](https://wpbean.com/woocommerce-product-gallery/pricing/)
 
@@ -27,8 +27,6 @@ https://www.youtube.com/watch?v=dlc2Mn_MRRs
 * WooCommerce lightbox gallery
 * Mobile-optimized product gallery layouts
 * AI-powered gallery assistant
-
-**Compatible with WooCommerce’s new Additional Variation Images Gallery feature.**
 
 = 👉 Ideal for anyone searching for: =
 
@@ -756,6 +754,12 @@ Yes. You can start with a ready-made preset and use AI suggestions to customize 
 
 = version 3.0.6 =
 * Freemius SDK updated.
+
+= version 3.0.7 =
+* Added Complianz compatibility: YouTube and Vimeo videos in the gallery now stay blocked until the visitor gives consent, when Complianz is blocking those services.
+* Blocked videos show the site's Complianz consent notice and load as soon as the visitor accepts, with no page reload.
+* YouTube and Vimeo thumbnails now wait for the same consent. Thumbnails hosted on your own site load as normal.
+* Added the `wpbean_pgs_video_consent_services` filter for controlling which video types wait for consent.
 
 == Upgrade Notice ==
 
